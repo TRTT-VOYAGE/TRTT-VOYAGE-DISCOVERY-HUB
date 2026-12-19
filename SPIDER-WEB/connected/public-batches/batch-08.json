@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.0.0",
+  "batch_id": "T23-PUBLIC-CONNECTION-08",
+  "observed_at": "2026-12-19T03:09:10.177Z",
+  "scope": "public_non_fork_only",
+  "connection_status": "METADATA_CONNECTED",
+  "connection_method": "GitHub REST API read-only metadata and latest-commit reads",
+  "source_snapshot": "TheRules registry/public-spider-web-graph.json observed 2026-12-18",
+  "repositories": [
+    {
+      "full_name": "TRTT-VOYAGE/trtt-ai-web-crawler-data-extractor",
+      "repository_id": 1492916067,
+      "language": null,
+      "updated_at": "2026-12-11T17:25:21Z",
+      "pushed_at": "2026-12-17T01:44:49Z",
+      "latest_commit_sha": "7ed84545c1f652682017413eeaa96caaa938f267",
+      "latest_commit_at": "2026-12-17T01:44:49Z",
+      "visibility": "public",
+      "private": false,
+      "fork": false,
+      "archived": false,
+      "default_branch": "main",
+      "connection_status": "METADATA_CONNECTED",
+      "evidence": {
+        "repository_metadata_url": "https://api.github.com/repos/TRTT-VOYAGE/trtt-ai-web-crawler-data-extractor",
+        "latest_commit_url": "https://api.github.com/repos/TRTT-VOYAGE/trtt-ai-web-crawler-data-extractor/commits?per_page=1",
+        "latest_commit_sha": "7ed84545c1f652682017413eeaa96caaa938f267",
+        "latest_commit_at": "2026-12-17T01:44:49Z"
+      }
+    },
+    {
+      "full_name": "TRTT-VOYAGE/TRTT-AIOS-BLUEPRINT-ENGINE",
+      "repository_id": 1474962096,
+      "language": "HTML",
+      "updated_at": "2026-12-13T12:29:02Z",
+      "pushed_at": "2026-12-17T01:21:48Z",
+      "latest_commit_sha": "aa6104a7dfebead71a3320837e1b1e79bd34ff7a",
+      "latest_commit_at": "2026-12-17T01:21:48Z",
+      "visibility": "public",
+      "private": false,
+      "fork": false,
+      "archived": false,
+      "default_branch": "main",
+      "connection_status": "METADATA_CONNECTED",
+      "evidence": {
+        "repository_metadata_url": "https://api.github.com/repos/TRTT-VOYAGE/TRTT-AIOS-BLUEPRINT-ENGINE",
+        "latest_commit_url": "https://api.github.com/repos/TRTT-VOYAGE/TRTT-AIOS-BLUEPRINT-ENGINE/commits?per_page=1",
+        "latest_commit_sha": "aa6104a7dfebead71a3320837e1b1e79bd34ff7a",
+        "latest_commit_at": "2026-12-17T01:21:48Z"
+      }
+    }
+  ],
+  "limitations": [
+    "Metadata and latest-commit endpoints responded successfully at observation time.",
+    "This proves read-only GitHub metadata connectivity only; it does not prove clone, push, dependency, runtime, Actions, or deployment health.",
+    "Private repository identities and metadata are excluded."
+  ]
+}
