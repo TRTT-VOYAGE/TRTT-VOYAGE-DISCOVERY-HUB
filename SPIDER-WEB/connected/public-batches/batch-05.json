@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.0.0",
+  "batch_id": "T23-PUBLIC-CONNECTION-05",
+  "observed_at": "2026-12-19T03:08:45.094Z",
+  "scope": "public_non_fork_only",
+  "connection_status": "METADATA_CONNECTED",
+  "connection_method": "GitHub REST API read-only metadata and latest-commit reads",
+  "source_snapshot": "TheRules registry/public-spider-web-graph.json observed 2026-12-18",
+  "repositories": [
+    {
+      "full_name": "TRTT-VOYAGE/potential-octo-computing-machine",
+      "repository_id": 1478675071,
+      "language": null,
+      "updated_at": "2026-12-11T18:11:59Z",
+      "pushed_at": "2026-12-16T14:48:26Z",
+      "latest_commit_sha": "7c248238f30dc3d692c007810075a8310085e710",
+      "latest_commit_at": "2026-12-16T14:48:20Z",
+      "visibility": "public",
+      "private": false,
+      "fork": false,
+      "archived": false,
+      "default_branch": "main",
+      "connection_status": "METADATA_CONNECTED",
+      "evidence": {
+        "repository_metadata_url": "https://api.github.com/repos/TRTT-VOYAGE/potential-octo-computing-machine",
+        "latest_commit_url": "https://api.github.com/repos/TRTT-VOYAGE/potential-octo-computing-machine/commits?per_page=1",
+        "latest_commit_sha": "7c248238f30dc3d692c007810075a8310085e710",
+        "latest_commit_at": "2026-12-16T14:48:20Z"
+      }
+    },
+    {
+      "full_name": "TRTT-VOYAGE/Privacy-Ownership-Controls",
+      "repository_id": 1478643095,
+      "language": null,
+      "updated_at": "2026-12-11T18:13:41Z",
+      "pushed_at": "2026-12-17T01:00:55Z",
+      "latest_commit_sha": "ce42a5419221c9cf00e81e562f42d081d61faaaf",
+      "latest_commit_at": "2026-12-17T01:00:55Z",
+      "visibility": "public",
+      "private": false,
+      "fork": false,
+      "archived": false,
+      "default_branch": "main",
+      "connection_status": "METADATA_CONNECTED",
+      "evidence": {
+        "repository_metadata_url": "https://api.github.com/repos/TRTT-VOYAGE/Privacy-Ownership-Controls",
+        "latest_commit_url": "https://api.github.com/repos/TRTT-VOYAGE/Privacy-Ownership-Controls/commits?per_page=1",
+        "latest_commit_sha": "ce42a5419221c9cf00e81e562f42d081d61faaaf",
+        "latest_commit_at": "2026-12-17T01:00:55Z"
+      }
+    }
+  ],
+  "limitations": [
+    "Metadata and latest-commit endpoints responded successfully at observation time.",
+    "This proves read-only GitHub metadata connectivity only; it does not prove clone, push, dependency, runtime, Actions, or deployment health.",
+    "Private repository identities and metadata are excluded."
+  ]
+}
