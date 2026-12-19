@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0.0",
+  "manifest_id": "TRTT-SPIDER-WEB-PUBLIC-PILOT-20261219",
+  "owner": "TRTT-VOYAGE",
+  "observed_on": "2026-12-19",
+  "scope": "public_pilot_only",
+  "privacy_note": "Contains public repository metadata only. Never add private repository identities or metadata to this file.",
+  "repositories": [
+    {
+      "full_name": "TRTT-VOYAGE/ABU-TAHER",
+      "repository_id": 529331693,
+      "visibility": "public",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "full_name": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "repository_id": 1397728099,
+      "visibility": "public",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "full_name": "TRTT-VOYAGE/TRTT-CLIENTFLOW",
+      "repository_id": 1491620746,
+      "visibility": "public",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "full_name": "TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS",
+      "repository_id": 1475803227,
+      "visibility": "public",
+      "default_branch": "main",
+      "archived": false
+    },
+    {
+      "full_name": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
+      "repository_id": 1491147427,
+      "visibility": "public",
+      "default_branch": "main",
+      "archived": false
+    }
+  ]
+}

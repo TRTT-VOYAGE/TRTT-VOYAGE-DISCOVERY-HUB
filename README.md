@@ -641,3 +641,8 @@ These are programme goals, not claims that 104 repositories are deployed, that p
 
 This section records the Owner's challenge and its intended direction. It does not silently grant permission for cross-repository writes, workflow execution, tests, deployments, releases, merges or other production actions. Those remain governed by the applicable authorization and repository policy.
 
+
+
+## Spider Web Pilot Workspace
+
+The T-21 five-repository breakout artifacts are indexed in [SPIDER-WEB/README.md](SPIDER-WEB/README.md). The inventory is a five-repository pilot; the 104-repository programme target is not yet fully reconciled.
