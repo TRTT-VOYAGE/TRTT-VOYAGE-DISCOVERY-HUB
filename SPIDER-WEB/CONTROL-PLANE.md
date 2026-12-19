@@ -1,50 +1,48 @@
-# Spider Web Control Plane — Pilot Dashboard
+# Spider Web Control Plane V2 — 104-Repositories
 
 **Owner:** ABU TAHER — ASHES KING  
 **Snapshot:** 2026-12-19 UTC  
-**Scope:** five public pilot repositories.
+**Public/private boundary:** public fleet evidence plus private aggregate count only.
 
 ## Fleet pulse
 
 | Signal | Result | Meaning |
 |---|---:|---|
-| Pilot repositories | 5 | Five selected public repositories |
-| Metadata API reads | 5 / 5 PASS | Valid repository JSON returned |
-| Public visibility | 5 / 5 PASS | All five are public |
-| Not archived | 5 / 5 PASS | GitHub metadata reports archived=false |
-| Latest commit metadata | 5 / 5 PASS | A latest commit record was returned |
-| Runtime / website health | 0 verified | NOT TESTED |
-| Deployment health | 0 verified | NOT TESTED |
-| Technical dependency edges | 0 verified | Directory links are not dependencies |
-| Full 104-repository reconciliation | BLOCKED / NOT VERIFIED | This pilot covers five only |
+| Public repositories | 89 | Public non-fork registry and live public-only search |
+| Private repositories | 15 | Owner-attested aggregate count only; no private identities stored here |
+| Total programme count | **104** | **89 Public + 15 Private = 104 RECONCILED** |
+| Public repository activity | 89 ACTIVE | GitHub public-only search; pushed within 90 days |
+| Public stale repositories | 0 | GitHub public-only search; no push before 2026-09-20 |
+| Public archived repositories | 0 | GitHub public-only archived query |
+| Five-repository metadata pilot | 5 / 5 PASS | Read-only GitHub metadata and latest-commit reads |
+| Five-repository dependency check | TESTED | 20 directed source-reference probes; zero technical dependency edges confirmed |
+| Application/runtime uptime | NOT CLAIMED | Repository activity is not service uptime |
+| Private per-repository state | PRIVATE | No names, IDs, URLs, code, metadata, or per-repo statuses in this public control plane |
 
-## Repository health table
+## Public/private lane separation
 
-| Repository | Role | Language | Latest commit (UTC) | Metadata | Runtime |
-|---|---|---|---|---|---|
-| [ABU-TAHER](https://github.com/TRTT-VOYAGE/ABU-TAHER) | Founder profile | Python | 2026-12-17 01:33:37 | <span>PUBLIC · ACTIVE · API_OK</span> | NOT_TESTED |
-| [Publishing Website](https://github.com/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website) | Publishing | HTML | 2026-12-18 21:06:36 | PUBLIC · ACTIVE · API_OK | NOT_TESTED |
-| [TRTT-CLIENTFLOW](https://github.com/TRTT-VOYAGE/TRTT-CLIENTFLOW) | CRM product | JavaScript | 2026-12-18 21:06:19 | PUBLIC · ACTIVE · API_OK | NOT_TESTED |
-| [DR-DK-SOVEREIGN-AI-OS](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS) | Factory / OS | HTML | 2026-12-18 21:05:17 | PUBLIC · ACTIVE · API_OK | NOT_TESTED |
-| [Discovery Hub](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB) | Discovery | Python | 2026-12-19 02:24:39 | PUBLIC · ACTIVE · API_OK | NOT_TESTED |
+### Public lane
+- Uses the 89 public non-fork repository records.
+- Reports repository activity as ACTIVE / STALE / ARCHIVED based on GitHub push/archival metadata.
+- Stores public repository identifiers and public evidence only.
 
-## Companion deliverables
+### Private lane
+- Private count: **15 (Owner-attested)**.
+- Private identities, names, IDs, URLs, code, language, commits, dependency edges, access results and metadata remain outside this public repository.
+- The public lane receives only the integer count 15 and the aggregate reconciliation result.
 
-The companion artifacts are maintained in their own independent Child PRs:
-- [Inventory and public manifest — PR #78](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB/pull/78)
-- [Evidence-labelled graph — PR #79](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB/pull/79)
-- [KING-NPU test — PR #81](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB/pull/81)
-- [One-command checker — PR #82](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB/pull/82)
+## Linked evidence artifacts
+
+- [89 + 15 = 104 reconciliation — PR #83](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB/pull/83)
+- [Private Lane design — this T-22 Child PR](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB/pull/84)
+- [Five-repository dependency real check — this T-22 Child PR](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB/pull/85)
+- [89-public repository health — this T-22 Child PR](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB/pull/86)
 
 ## Status semantics
 
-- **API_OK:** a read-only GitHub repository metadata request and latest-commit request returned parseable data.
-- **ACTIVE:** GitHub metadata reports `archived=false`; it does not mean the app is online.
-- **NOT_TESTED:** no HTTP application probe, workflow execution, deployment check or production test was performed.
-- **NOT_VERIFIED:** no source/configuration evidence supports a technical dependency claim.
-
-## Fleet boundary
-
-TheRules' canonical public registry snapshot lists 89 public non-fork repositories observed on 2026-12-18. The Owner-stated 104-repository target is not reconciled by this five-repository pilot. Private identities and metadata are excluded from this public dashboard. A future full-fleet run must use a separate Owner-controlled private manifest stored outside this repository.
+- **ACTIVE / STALE / ARCHIVED:** GitHub repository activity/archival classification only.
+- **TESTED:** the bounded read-only metadata and source-reference checks were executed.
+- **RECONCILED:** aggregate arithmetic 89 + 15 = 104; the private count remains Owner-attested.
+- **NOT CLAIMED:** runtime uptime, deployment health, or private repository connectivity.
 
 **Human Leads. AI Assists. GitHub Proves.**
