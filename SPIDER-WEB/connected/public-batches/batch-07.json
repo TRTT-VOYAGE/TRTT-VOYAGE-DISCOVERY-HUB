@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.0.0",
+  "batch_id": "T23-PUBLIC-CONNECTION-07",
+  "observed_at": "2026-12-19T03:09:10.177Z",
+  "scope": "public_non_fork_only",
+  "connection_status": "METADATA_CONNECTED",
+  "connection_method": "GitHub REST API read-only metadata and latest-commit reads",
+  "source_snapshot": "TheRules registry/public-spider-web-graph.json observed 2026-12-18",
+  "repositories": [
+    {
+      "full_name": "TRTT-VOYAGE/THINKING-ROOM---TRTT-VOYAGE",
+      "repository_id": 1478557585,
+      "language": "TypeScript",
+      "updated_at": "2026-12-13T12:18:07Z",
+      "pushed_at": "2026-12-17T00:44:57Z",
+      "latest_commit_sha": "27b660d9653b1f1b8785836c52628b874b12863a",
+      "latest_commit_at": "2026-12-17T00:44:45Z",
+      "visibility": "public",
+      "private": false,
+      "fork": false,
+      "archived": false,
+      "default_branch": "main",
+      "connection_status": "METADATA_CONNECTED",
+      "evidence": {
+        "repository_metadata_url": "https://api.github.com/repos/TRTT-VOYAGE/THINKING-ROOM---TRTT-VOYAGE",
+        "latest_commit_url": "https://api.github.com/repos/TRTT-VOYAGE/THINKING-ROOM---TRTT-VOYAGE/commits?per_page=1",
+        "latest_commit_sha": "27b660d9653b1f1b8785836c52628b874b12863a",
+        "latest_commit_at": "2026-12-17T00:44:45Z"
+      }
+    },
+    {
+      "full_name": "TRTT-VOYAGE/trtt-ai-model-framework",
+      "repository_id": 1492915907,
+      "language": null,
+      "updated_at": "2026-12-11T17:25:20Z",
+      "pushed_at": "2026-12-17T01:06:07Z",
+      "latest_commit_sha": "227b6dd78aa936e66d1ae4b8351b1298c710e2ba",
+      "latest_commit_at": "2026-12-17T01:06:07Z",
+      "visibility": "public",
+      "private": false,
+      "fork": false,
+      "archived": false,
+      "default_branch": "main",
+      "connection_status": "METADATA_CONNECTED",
+      "evidence": {
+        "repository_metadata_url": "https://api.github.com/repos/TRTT-VOYAGE/trtt-ai-model-framework",
+        "latest_commit_url": "https://api.github.com/repos/TRTT-VOYAGE/trtt-ai-model-framework/commits?per_page=1",
+        "latest_commit_sha": "227b6dd78aa936e66d1ae4b8351b1298c710e2ba",
+        "latest_commit_at": "2026-12-17T01:06:07Z"
+      }
+    }
+  ],
+  "limitations": [
+    "Metadata and latest-commit endpoints responded successfully at observation time.",
+    "This proves read-only GitHub metadata connectivity only; it does not prove clone, push, dependency, runtime, Actions, or deployment health.",
+    "Private repository identities and metadata are excluded."
+  ]
+}
