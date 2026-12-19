@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.0.0",
+  "batch_id": "T23-PUBLIC-CONNECTION-01",
+  "observed_at": "2026-12-19T03:08:45.094Z",
+  "scope": "public_non_fork_only",
+  "connection_status": "METADATA_CONNECTED",
+  "connection_method": "GitHub REST API read-only metadata and latest-commit reads",
+  "source_snapshot": "TheRules registry/public-spider-web-graph.json observed 2026-12-18",
+  "repositories": [
+    {
+      "full_name": "TRTT-VOYAGE/Affiliate-Offer-Truth-Verifier",
+      "repository_id": 1478677966,
+      "language": null,
+      "updated_at": "2026-12-13T11:17:56Z",
+      "pushed_at": "2026-12-16T14:49:04Z",
+      "latest_commit_sha": "06e4d41488abe91b2e2bc3b1a88bb3085d70a5f3",
+      "latest_commit_at": "2026-12-16T14:48:58Z",
+      "visibility": "public",
+      "private": false,
+      "fork": false,
+      "archived": false,
+      "default_branch": "main",
+      "connection_status": "METADATA_CONNECTED",
+      "evidence": {
+        "repository_metadata_url": "https://api.github.com/repos/TRTT-VOYAGE/Affiliate-Offer-Truth-Verifier",
+        "latest_commit_url": "https://api.github.com/repos/TRTT-VOYAGE/Affiliate-Offer-Truth-Verifier/commits?per_page=1",
+        "latest_commit_sha": "06e4d41488abe91b2e2bc3b1a88bb3085d70a5f3",
+        "latest_commit_at": "2026-12-16T14:48:58Z"
+      }
+    },
+    {
+      "full_name": "TRTT-VOYAGE/AI-Hallucination-Fact-Check-Gatekeeper",
+      "repository_id": 1478668145,
+      "language": null,
+      "updated_at": "2026-12-13T11:11:46Z",
+      "pushed_at": "2026-12-16T14:52:56Z",
+      "latest_commit_sha": "d5bcb417cb9e42a4dd1357c1441f4d2c469b298f",
+      "latest_commit_at": "2026-12-16T14:52:19Z",
+      "visibility": "public",
+      "private": false,
+      "fork": false,
+      "archived": false,
+      "default_branch": "main",
+      "connection_status": "METADATA_CONNECTED",
+      "evidence": {
+        "repository_metadata_url": "https://api.github.com/repos/TRTT-VOYAGE/AI-Hallucination-Fact-Check-Gatekeeper",
+        "latest_commit_url": "https://api.github.com/repos/TRTT-VOYAGE/AI-Hallucination-Fact-Check-Gatekeeper/commits?per_page=1",
+        "latest_commit_sha": "d5bcb417cb9e42a4dd1357c1441f4d2c469b298f",
+        "latest_commit_at": "2026-12-16T14:52:19Z"
+      }
+    }
+  ],
+  "limitations": [
+    "Metadata and latest-commit endpoints responded successfully at observation time.",
+    "This proves read-only GitHub metadata connectivity only; it does not prove clone, push, dependency, runtime, Actions, or deployment health.",
+    "Private repository identities and metadata are excluded."
+  ]
+}
