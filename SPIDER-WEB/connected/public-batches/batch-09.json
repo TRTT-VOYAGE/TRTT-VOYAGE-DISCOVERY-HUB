@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.0.0",
+  "batch_id": "T23-PUBLIC-CONNECTION-09",
+  "observed_at": "2026-12-19T03:09:10.177Z",
+  "scope": "public_non_fork_only",
+  "connection_status": "METADATA_CONNECTED",
+  "connection_method": "GitHub REST API read-only metadata and latest-commit reads",
+  "source_snapshot": "TheRules registry/public-spider-web-graph.json observed 2026-12-18",
+  "repositories": [
+    {
+      "full_name": "TRTT-VOYAGE/TRTT-AIOS-FACTORY-CONTROL-PLANE",
+      "repository_id": 1494880993,
+      "language": null,
+      "updated_at": "2026-12-13T12:44:34Z",
+      "pushed_at": "2026-12-17T01:44:52Z",
+      "latest_commit_sha": "94bd1cc47ee959f3ac55d1a29db3c7aaadb51c3b",
+      "latest_commit_at": "2026-12-17T01:44:52Z",
+      "visibility": "public",
+      "private": false,
+      "fork": false,
+      "archived": false,
+      "default_branch": "main",
+      "connection_status": "METADATA_CONNECTED",
+      "evidence": {
+        "repository_metadata_url": "https://api.github.com/repos/TRTT-VOYAGE/TRTT-AIOS-FACTORY-CONTROL-PLANE",
+        "latest_commit_url": "https://api.github.com/repos/TRTT-VOYAGE/TRTT-AIOS-FACTORY-CONTROL-PLANE/commits?per_page=1",
+        "latest_commit_sha": "94bd1cc47ee959f3ac55d1a29db3c7aaadb51c3b",
+        "latest_commit_at": "2026-12-17T01:44:52Z"
+      }
+    },
+    {
+      "full_name": "TRTT-VOYAGE/TRTT-AIOS-GITOPS-ENGINE",
+      "repository_id": 1431484065,
+      "language": "HTML",
+      "updated_at": "2026-12-13T12:44:23Z",
+      "pushed_at": "2026-12-17T01:23:45Z",
+      "latest_commit_sha": "d5a5b4526892fdeb8ad59cca84e503a3e23c6673",
+      "latest_commit_at": "2026-12-17T01:22:36Z",
+      "visibility": "public",
+      "private": false,
+      "fork": false,
+      "archived": false,
+      "default_branch": "main",
+      "connection_status": "METADATA_CONNECTED",
+      "evidence": {
+        "repository_metadata_url": "https://api.github.com/repos/TRTT-VOYAGE/TRTT-AIOS-GITOPS-ENGINE",
+        "latest_commit_url": "https://api.github.com/repos/TRTT-VOYAGE/TRTT-AIOS-GITOPS-ENGINE/commits?per_page=1",
+        "latest_commit_sha": "d5a5b4526892fdeb8ad59cca84e503a3e23c6673",
+        "latest_commit_at": "2026-12-17T01:22:36Z"
+      }
+    }
+  ],
+  "limitations": [
+    "Metadata and latest-commit endpoints responded successfully at observation time.",
+    "This proves read-only GitHub metadata connectivity only; it does not prove clone, push, dependency, runtime, Actions, or deployment health.",
+    "Private repository identities and metadata are excluded."
+  ]
+}
