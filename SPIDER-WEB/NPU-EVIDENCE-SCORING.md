@@ -27,7 +27,7 @@ SPIDER-WEB/npu_evidence.py evaluates one result object returned by the KING-NPU 
 - INCOMPLETE — the probe says metadata is connected, but one or more evidence fields fail validation.
 - FAIL — the probe status is not CONNECTED_METADATA_ONLY, or the input is not an object.
 
-The result includes failed_checks, making the score auditable rather than opaque. The T-47 CLI report embeds this assessment under each result's evidence field.
+The result includes failed_checks, making the score auditable rather than opaque. The T-47 CLI report embeds this assessment under each result's evidence field. T-48 adds a report-level `evidence_summary` with the assessed repository count, two-decimal average score, and PASS/INCOMPLETE/FAIL counts. Invalid assessment objects or statuses are counted as FAIL, and invalid scores contribute zero.
 
 ## Use
 
@@ -44,5 +44,6 @@ A 100/100 score proves only that the supplied public metadata record satisfies t
 
 - Source implementation: T-46 Child PR.
 - CLI integration: T-47 Child PR; every result now carries an evidence object in the JSON report.
+- Aggregate summary: T-48 Child PR; report-level summary is derived only from those per-repository evidence objects.
 - Synthetic unit tests: run by the repository quality workflow when the PR is opened.
 - Live API execution and production runtime: NOT TESTED.

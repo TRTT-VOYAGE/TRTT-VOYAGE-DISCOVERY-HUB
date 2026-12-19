@@ -153,15 +153,15 @@ def probe(full_name: str) -> dict[str, Any]:
     }
 
 
-def _load_evidence_scorer():
-    """Load the sibling pure-Python scorer without requiring a package install."""
+def _load_evidence_module():
+    """Load the sibling pure-Python evidence module without package installation."""
     scorer_path = Path(__file__).with_name("npu_evidence.py")
     spec = importlib.util.spec_from_file_location("npu_evidence", scorer_path)
     if spec is None or spec.loader is None:
         raise RuntimeError("KING-NPU evidence scorer could not be loaded")
     module = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(module)
-    return module.score_probe_result
+    return module
 
 
 def main() -> int:
@@ -189,11 +189,16 @@ def main() -> int:
         return 2
 
     results = [probe(item["full_name"]) for item in repositories]
-    score_probe_result = _load_evidence_scorer()
+    evidence_module_path = Path(__file__).with_name("npu_evidence.py")
+    evidence_module = _load_evidence_module()
+    score_probe_result = evidence_module.score_probe_result
     results = [
         {**item, "evidence": score_probe_result(item)}
         for item in results
     ]
+    evidence_summary = evidence_module.summarize_evidence_assessments(
+        [item["evidence"] for item in results]
+    )
     passed = sum(item.get("status") == "CONNECTED_METADATA_ONLY" for item in results)
     print(json.dumps({
         "probe": "KING-NPU",
@@ -201,6 +206,7 @@ def main() -> int:
         "repositories_checked": len(results),
         "connected_metadata_only": passed,
         "failed": len(results) - passed,
+        "evidence_summary": evidence_summary,
         "runtime_health": "NOT_TESTED",
         "results": results,
     }, indent=2, sort_keys=True))

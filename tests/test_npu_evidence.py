@@ -72,6 +72,45 @@ class NpuEvidenceScoringTests(unittest.TestCase):
         result = npu_evidence.score_probe_result(record)
         self.assertIn("both_api_responses_http_200", result["failed_checks"])
 
+    def test_summary_aggregates_statuses_and_average_score(self):
+        assessments = [
+            {"evidence_score": 100, "evidence_status": "PASS"},
+            {"evidence_score": 70, "evidence_status": "INCOMPLETE"},
+            {"evidence_score": 0, "evidence_status": "FAIL"},
+        ]
+        summary = npu_evidence.summarize_evidence_assessments(assessments)
+        self.assertEqual(summary["repositories_assessed"], 3)
+        self.assertEqual(summary["average_score"], 56.67)
+        self.assertEqual(
+            summary["status_counts"],
+            {"PASS": 1, "INCOMPLETE": 1, "FAIL": 1},
+        )
+        self.assertEqual(
+            summary["scope"],
+            "PUBLIC_REPOSITORY_AND_COMMIT_METADATA_ONLY",
+        )
+
+    def test_summary_fails_closed_for_invalid_assessment(self):
+        summary = npu_evidence.summarize_evidence_assessments([
+            {"evidence_score": True, "evidence_status": "UNKNOWN"},
+            None,
+        ])
+        self.assertEqual(summary["repositories_assessed"], 2)
+        self.assertEqual(summary["average_score"], 0)
+        self.assertEqual(
+            summary["status_counts"],
+            {"PASS": 0, "INCOMPLETE": 0, "FAIL": 2},
+        )
+
+    def test_empty_summary_is_deterministic(self):
+        summary = npu_evidence.summarize_evidence_assessments([])
+        self.assertEqual(summary["repositories_assessed"], 0)
+        self.assertEqual(summary["average_score"], 0)
+        self.assertEqual(
+            summary["status_counts"],
+            {"PASS": 0, "INCOMPLETE": 0, "FAIL": 0},
+        )
+
     def test_non_object_input_returns_zero_score(self):
         result = npu_evidence.score_probe_result(None)
         self.assertEqual(result["evidence_score"], 0)

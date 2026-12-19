@@ -84,3 +84,37 @@ def score_probe_result(result: Any) -> dict[str, Any]:
         "failed_checks": failed,
         "scope": "PUBLIC_REPOSITORY_AND_COMMIT_METADATA_ONLY",
     }
+
+
+def summarize_evidence_assessments(assessments: Any) -> dict[str, Any]:
+    """Summarize per-repository assessments without overstating their scope."""
+    if not isinstance(assessments, list):
+        assessments = []
+
+    status_counts = {"PASS": 0, "INCOMPLETE": 0, "FAIL": 0}
+    total_score = 0
+    for assessment in assessments:
+        if not isinstance(assessment, dict):
+            status_counts["FAIL"] += 1
+            continue
+        status = assessment.get("evidence_status")
+        if status not in status_counts:
+            status = "FAIL"
+        status_counts[status] += 1
+        score = assessment.get("evidence_score")
+        if (
+            not isinstance(score, int)
+            or isinstance(score, bool)
+            or score < 0
+            or score > 100
+        ):
+            score = 0
+        total_score += score
+
+    count = len(assessments)
+    return {
+        "repositories_assessed": count,
+        "average_score": round(total_score / count, 2) if count else 0,
+        "status_counts": status_counts,
+        "scope": "PUBLIC_REPOSITORY_AND_COMMIT_METADATA_ONLY",
+    }

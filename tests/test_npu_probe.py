@@ -181,6 +181,9 @@ class NpuProbeTests(unittest.TestCase):
         self.assertEqual(exit_code, 0)
         self.assertEqual(payload["results"][0]["evidence"]["evidence_score"], 100)
         self.assertEqual(payload["results"][0]["evidence"]["evidence_status"], "PASS")
+        self.assertEqual(payload["evidence_summary"]["repositories_assessed"], 1)
+        self.assertEqual(payload["evidence_summary"]["average_score"], 100)
+        self.assertEqual(payload["evidence_summary"]["status_counts"]["PASS"], 1)
 
     @patch("urllib.request.urlopen")
     def test_invalid_repository_name_does_not_make_request(self, urlopen):
