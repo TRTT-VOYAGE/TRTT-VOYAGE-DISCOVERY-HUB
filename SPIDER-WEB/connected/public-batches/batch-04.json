@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.0.0",
+  "batch_id": "T23-PUBLIC-CONNECTION-04",
+  "observed_at": "2026-12-19T03:08:45.094Z",
+  "scope": "public_non_fork_only",
+  "connection_status": "METADATA_CONNECTED",
+  "connection_method": "GitHub REST API read-only metadata and latest-commit reads",
+  "source_snapshot": "TheRules registry/public-spider-web-graph.json observed 2026-12-18",
+  "repositories": [
+    {
+      "full_name": "TRTT-VOYAGE/Mobile-GitHub-Trigger-Console",
+      "repository_id": 1478633785,
+      "language": "TypeScript",
+      "updated_at": "2026-12-13T12:15:56Z",
+      "pushed_at": "2026-12-16T14:49:44Z",
+      "latest_commit_sha": "0325df95481c5ef5ff1c45f02c3f8d31273dabc7",
+      "latest_commit_at": "2026-12-16T14:49:39Z",
+      "visibility": "public",
+      "private": false,
+      "fork": false,
+      "archived": false,
+      "default_branch": "main",
+      "connection_status": "METADATA_CONNECTED",
+      "evidence": {
+        "repository_metadata_url": "https://api.github.com/repos/TRTT-VOYAGE/Mobile-GitHub-Trigger-Console",
+        "latest_commit_url": "https://api.github.com/repos/TRTT-VOYAGE/Mobile-GitHub-Trigger-Console/commits?per_page=1",
+        "latest_commit_sha": "0325df95481c5ef5ff1c45f02c3f8d31273dabc7",
+        "latest_commit_at": "2026-12-16T14:49:39Z"
+      }
+    },
+    {
+      "full_name": "TRTT-VOYAGE/news-automation",
+      "repository_id": 1390863032,
+      "language": "Python",
+      "updated_at": "2026-12-13T12:04:33Z",
+      "pushed_at": "2026-12-16T14:51:48Z",
+      "latest_commit_sha": "95e1ba75b4516170fee5ee6968fec4bf316cd50c",
+      "latest_commit_at": "2026-12-16T14:51:48Z",
+      "visibility": "public",
+      "private": false,
+      "fork": false,
+      "archived": false,
+      "default_branch": "main",
+      "connection_status": "METADATA_CONNECTED",
+      "evidence": {
+        "repository_metadata_url": "https://api.github.com/repos/TRTT-VOYAGE/news-automation",
+        "latest_commit_url": "https://api.github.com/repos/TRTT-VOYAGE/news-automation/commits?per_page=1",
+        "latest_commit_sha": "95e1ba75b4516170fee5ee6968fec4bf316cd50c",
+        "latest_commit_at": "2026-12-16T14:51:48Z"
+      }
+    }
+  ],
+  "limitations": [
+    "Metadata and latest-commit endpoints responded successfully at observation time.",
+    "This proves read-only GitHub metadata connectivity only; it does not prove clone, push, dependency, runtime, Actions, or deployment health.",
+    "Private repository identities and metadata are excluded."
+  ]
+}
